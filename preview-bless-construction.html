@@ -27,6 +27,32 @@
 @media(max-width:850px){.trust-head{display:block}.trust-intro{margin-top:18px}.stats-grid{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(n+3){border-top:1px solid #ffffff35}.stat:nth-child(3){padding-left:0}}
 @media(max-width:520px){.trust{padding:65px 0}.stats-grid{grid-template-columns:1fr 1fr}.stat{padding:20px 12px 20px 0}.stat:not(:first-child){padding-left:12px}.stat:nth-child(odd){padding-left:0}.stat strong{font-size:42px}.stat span{font-size:9px}}
 
+
+
+/* Responsive header refinement */
+@media (max-width: 850px) {
+  .nav .wrap { gap: 14px; }
+  .brand { flex: 0 1 auto; min-width: 0; gap: 10px; }
+  .brandtext { min-width: 0; }
+  .brandtext b { white-space: nowrap; }
+  .links { flex: 0 0 auto; }
+  .nav-cta { white-space: nowrap; }
+}
+@media (max-width: 520px) {
+  .nav { height: 76px; }
+  .nav .wrap { gap: 10px; }
+  .brand { gap: 9px; }
+  .logo { width: 44px; height: 44px; flex: 0 0 44px; }
+  .brandtext b { font-size: 18px; line-height: 1; letter-spacing: 0; }
+  .brandtext small { font-size: 6.5px; letter-spacing: .15em; }
+  .links { gap: 0; }
+  .nav-cta { font-size: 8px; padding: 10px 9px; letter-spacing: .08em; }
+}
+@media (max-width: 380px) {
+  .nav-cta { display: none; }
+  .nav .wrap { justify-content: flex-start; }
+  .brandtext b { font-size: 18px; }
+}
 </style>
 </head>
 <body>
