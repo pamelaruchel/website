@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171916" />
+  <meta name="description" content="Premier Concrete and Tractor Services offers concrete and tractor/dirt work in Attalla, Alabama. Call or email to discuss your project." />
+  <title>Premier Concrete & Tractor Services | Attalla, AL</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    :root{--ink:#171916;--paper:#f4f3ee;--lime:#c8e16a;--muted:#a8aaa2}
+    *{box-sizing:border-box}
+    body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink)}
+    h1,h2,h3,.display{font-family:'Manrope',sans-serif}
+    .noise{position:relative;isolation:isolate}
+    .noise:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.23'/%3E%3C/svg%3E")}
+    .hero-bg{background:linear-gradient(90deg,rgba(17,20,17,.92) 0%,rgba(17,20,17,.72) 48%,rgba(17,20,17,.12) 100%),url('https://amlconcrete.com.au/assets/hero-concrete-work-Dgw-byN5.jpg') center/cover}
+    .grid-lines{background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:54px 54px}
+    .service-img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+    .service-card:hover .service-img{transform:scale(1.055)}
+    .outline-text{-webkit-text-stroke:1px rgba(255,255,255,.5);color:transparent}
+    .field{width:100%;background:#fff;border:1px solid #dedfd7;padding:14px 15px;outline:none;transition:border .2s,box-shadow .2s;border-radius:2px}
+    .field:focus{border-color:#829b38;box-shadow:0 0 0 3px rgba(200,225,106,.25)}
+    .lime-btn{background:var(--lime);color:#171916;transition:transform .2s,background .2s}
+    .lime-btn:hover{background:#d7ed87;transform:translateY(-2px)}
+    .dark-btn{border:1px solid rgba(255,255,255,.35);transition:background .2s,border .2s}
+    .dark-btn:hover{background:rgba(255,255,255,.1);border-color:white}
+    .marquee{white-space:nowrap;animation:marquee 28s linear infinite}
+    @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @media(prefers-reduced-motion:reduce){.marquee{animation:none}*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <!-- PREVIEW CONCEPT: stock imagery is used for visual direction, not represented as the company's completed projects. -->
+  <div class="bg-[#171916] text-white text-[11px] tracking-[.16em] uppercase py-2.5 px-5 text-center">Concrete work • Tractor services • Attalla, Alabama</div>
+  <header class="absolute z-30 top-10 left-0 right-0 text-white">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between border-b border-white/20">
+      <a href="#top" class="flex items-center gap-3" aria-label="Premier Concrete home">
+        <span class="w-10 h-10 border border-[#c8e16a] flex items-center justify-center text-[#c8e16a] font-extrabold text-lg">P.</span>
+        <span class="leading-tight"><span class="block font-bold tracking-[.12em] text-[13px]">PREMIER</span><span class="block text-[9px] tracking-[.19em] text-white/65">CONCRETE & TRACTOR SERVICES</span></span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-9 text-[12px] tracking-wide text-white/80">
+        <a class="hover:text-[#c8e16a]" href="#services">Services</a><a class="hover:text-[#c8e16a]" href="#work">Gallery</a><a class="hover:text-[#c8e16a]" href="#faq">FAQ</a><a class="hover:text-[#c8e16a]" href="#contact">Contact</a>
+      </nav>
+      <a href="tel:+12564868126" class="hidden sm:inline-flex items-center gap-3 text-xs font-semibold"><span class="text-[#c8e16a]">CALL MIKE</span><span>+1 256-486-8126 ↗</span></a>
+      <button id="menuBtn" class="lg:hidden border border-white/30 px-3 py-2 text-xs" aria-label="Open menu">MENU</button>
+    </div>
+    <div id="mobileMenu" class="hidden lg:hidden bg-[#171916] px-6 py-5 space-y-4 text-sm"><a class="block" href="#services">Services</a><a class="block" href="#work">Gallery</a><a class="block" href="#faq">FAQ</a><a class="block" href="#contact">Contact</a><a class="block text-[#c8e16a]" href="tel:+12564868126">Call +1 256-486-8126</a></div>
+  </header>
+
+  <main id="top">
+    <section class="hero-bg noise min-h-[760px] lg:min-h-[850px] flex items-center text-white relative overflow-hidden">
+      <div class="absolute inset-0 grid-lines opacity-50"></div>
+      <div class="max-w-7xl mx-auto w-full px-5 lg:px-8 pt-36 pb-24 relative z-10">
+        <div class="max-w-3xl" data-aos="fade-up" data-aos-duration="900">
+          <div class="flex items-center gap-3 mb-8"><span class="w-8 h-px bg-[#c8e16a]"></span><span class="text-[11px] tracking-[.22em] uppercase text-white/75">Attalla, Alabama & surrounding areas</span></div>
+          <h1 class="display font-extrabold text-[clamp(3.5rem,8vw,7.5rem)] leading-[.93] tracking-[-.065em]">Groundwork<br><span class="text-[#c8e16a]">that lasts.</span></h1>
+          <p class="mt-8 max-w-xl text-white/75 text-base sm:text-lg leading-8">From concrete projects to dirt work, get the job moving with a team focused on solid work and a clean finish.</p>
+          <div class="mt-10 flex flex-col sm:flex-row gap-3">
+            <a href="#contact" class="lime-btn inline-flex items-center justify-between gap-10 px-6 py-4 text-xs font-bold uppercase tracking-[.13em]">Request an estimate <span class="text-lg">↗</span></a>
+            <a href="tel:+12564868126" class="dark-btn inline-flex items-center justify-center px-6 py-4 text-xs font-semibold tracking-wide">Call +1 256-486-8126</a>
+          </div>
+        </div>
+        <div class="absolute right-8 bottom-10 hidden xl:flex items-center gap-4 text-[10px] tracking-[.2em] uppercase text-white/60"><span class="w-12 h-px bg-white/40"></span>Built for the ground up</div>
+      </div>
+      <div class="absolute bottom-0 left-0 right-0 border-t border-white/20 bg-black/20 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 py-5 flex flex-wrap items-center justify-between gap-4 text-[10px] tracking-[.18em] uppercase text-white/70"><span>Concrete services</span><span class="text-[#c8e16a]">✳</span><span>Tractor & dirt work</span><span class="text-[#c8e16a]">✳</span><span>Residential projects</span><span class="text-[#c8e16a]">✳</span><span>Local service</span></div>
+      </div>
+    </section>
+
+    <section id="services" class="py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10" data-aos="fade-up">
+          <div><p class="text-xs tracking-[.2em] uppercase text-[#71813e] mb-4">What Premier does</p><h2 class="display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-.055em]">Concrete work.<br><span class="text-[#8c9183]">Dirt work. Done.</span></h2></div>
+          <p class="max-w-sm text-sm leading-7 text-[#666a61]">For driveways, slabs and property groundwork in and around Attalla, Alabama. Call to talk through your project.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-5">
+          <article class="service-card group bg-white overflow-hidden" data-aos="fade-up"><div class="h-56 sm:h-64 overflow-hidden relative"><img class="service-img w-full h-full object-cover" src="https://www.cityconcretesydney.com.au/wp-content/gallery/new-projects/IMG-20190318-WA0027.jpg" data-fallback="https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D1920%2Cfit%3Dcrop/m2WEZr9oybunOQnk/davis-concrete-4-pQtTeWN2Wg3mEpSh.webp" alt="Residential concrete driveway installation" loading="eager"><span class="absolute top-5 left-5 bg-[#c8e16a] px-3 py-2 text-[10px] uppercase tracking-widest font-bold">01 / Concrete</span></div><div class="p-7"><h3 class="display text-2xl font-bold tracking-tight">Driveways & flatwork</h3><p class="text-sm text-[#777b72] leading-6 mt-3">Concrete driveways and other flat surfaces for everyday access and use.</p></div></article>
+          <article class="service-card group bg-white overflow-hidden" data-aos="fade-up" data-aos-delay="100"><div class="h-56 sm:h-64 overflow-hidden relative"><img class="service-img w-full h-full object-cover" src="https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D1920%2Cfit%3Dcrop/m2WEZr9oybunOQnk/davis-concrete-4-pQtTeWN2Wg3mEpSh.webp" data-fallback="https://amlconcrete.com.au/assets/hero-concrete-work-Dgw-byN5.jpg" alt="New concrete slab installation" loading="lazy"><span class="absolute top-5 left-5 bg-[#c8e16a] px-3 py-2 text-[10px] uppercase tracking-widest font-bold">02 / Slabs</span></div><div class="p-7"><h3 class="display text-2xl font-bold tracking-tight">Slabs & pads</h3><p class="text-sm text-[#777b72] leading-6 mt-3">Concrete slabs and pads for residential projects. Share what you have in mind to confirm the scope.</p></div></article>
+          <article class="service-card group bg-white overflow-hidden" data-aos="fade-up" data-aos-delay="180"><div class="h-56 sm:h-64 overflow-hidden relative"><img class="service-img w-full h-full object-cover" src="https://images.squarespace-cdn.com/content/v1/5ad3c0c5e17ba3c3e2a660b1/1538081848876-N3YJ1J42P739RGEOHBBH/TGS-RKR-11.jpg?format=1000w" data-fallback="https://wrsweb.com/asset/69c40e93afc16/MountainGate-2.JPG?fit=crop&fm=webp&h=664&w=763" alt="Tractor carrying out earthmoving and grading work" loading="lazy"><span class="absolute top-5 left-5 bg-[#c8e16a] px-3 py-2 text-[10px] uppercase tracking-widest font-bold">03 / Groundwork</span></div><div class="p-7"><h3 class="display text-2xl font-bold tracking-tight">Tractor & dirt work</h3><p class="text-sm text-[#777b72] leading-6 mt-3">Tractor work and ground preparation to help get a property ready for its next project.</p></div></article>
+        </div>
+        <div class="mt-9 flex flex-col sm:flex-row gap-3"><a href="tel:+12564868126" class="lime-btn inline-flex items-center justify-center gap-5 px-6 py-4 text-xs font-bold uppercase tracking-[.13em]">Call to discuss your project <span class="text-lg">↗</span></a><a href="#contact" class="inline-flex items-center justify-center border border-[#c5c7bd] px-6 py-4 text-xs font-bold uppercase tracking-[.13em] hover:border-[#829b38]">Request an estimate</a></div>
+      </div>
+    </section>
+
+    <section id="work" class="bg-[#e8e8df] py-20 lg:py-24 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="flex flex-col md:flex-row justify-between md:items-end gap-5 mb-10" data-aos="fade-up"><div><p class="text-xs tracking-[.2em] uppercase text-[#71813e] mb-4">A look at the work</p><h2 class="display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-.055em]">Built from<br>the ground up.</h2></div><p class="max-w-sm text-sm leading-7 text-[#666a61]">A few examples of the kind of concrete and groundwork projects customers may be planning.</p></div>
+        <div class="grid grid-cols-12 gap-3 sm:gap-5">
+          <div class="col-span-12 md:col-span-7 h-[280px] sm:h-[440px] overflow-hidden relative" data-aos="fade-up"><img class="w-full h-full object-cover" src="https://amlconcrete.com.au/assets/hero-concrete-work-Dgw-byN5.jpg" data-fallback="https://www.cityconcretesydney.com.au/wp-content/gallery/new-projects/IMG-20190318-WA0027.jpg" alt="Concrete slab being finished at a residential property" loading="lazy"><span class="absolute bottom-5 left-5 text-white text-xs uppercase tracking-[.18em] drop-shadow">Concrete installation</span></div>
+          <div class="col-span-12 md:col-span-5 grid grid-rows-2 gap-3 sm:gap-5"><div class="h-[220px] sm:h-[210px] overflow-hidden relative" data-aos="fade-up" data-aos-delay="100"><img class="w-full h-full object-cover" src="https://images.squarespace-cdn.com/content/v1/5ad3c0c5e17ba3c3e2a660b1/1538081848876-N3YJ1J42P739RGEOHBBH/TGS-RKR-11.jpg?format=1000w" data-fallback="https://wrsweb.com/asset/69c40e93afc16/MountainGate-2.JPG?fit=crop&fm=webp&h=664&w=763" alt="Tractor grading a large dirt area" loading="lazy"><span class="absolute bottom-4 left-4 text-white text-xs uppercase tracking-[.18em] drop-shadow">Tractor & dirt work</span></div><div class="h-[220px] sm:h-[210px] overflow-hidden relative" data-aos="fade-up" data-aos-delay="180"><img class="w-full h-full object-cover" src="https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D1920%2Cfit%3Dcrop/m2WEZr9oybunOQnk/davis-concrete-4-pQtTeWN2Wg3mEpSh.webp" data-fallback="https://www.cityconcretesydney.com.au/wp-content/gallery/new-projects/IMG-20190318-WA0027.jpg" alt="Concrete slab prepared for a residential project" loading="lazy"><span class="absolute bottom-4 left-4 text-white text-xs uppercase tracking-[.18em] drop-shadow">Slabs & flatwork</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-[.75fr_1.25fr] gap-12 lg:gap-20">
+        <div data-aos="fade-up"><p class="text-xs tracking-[.2em] uppercase text-[#71813e] mb-4">Quick answers</p><h2 class="display text-4xl sm:text-5xl font-extrabold tracking-[-.055em]">Good to know<br><span class="text-[#8c9183]">before you call.</span></h2><p class="mt-5 text-sm text-[#666a61] leading-7">Have another question? Call Mike and tell him what you're planning.</p><a href="tel:+12564868126" class="inline-flex mt-6 text-sm font-bold border-b border-[#829b38] pb-2">+1 256-486-8126 ↗</a></div>
+        <div class="divide-y divide-[#d5d6cd] border-y border-[#d5d6cd]" data-aos="fade-up" data-aos-delay="100">
+          <details class="group py-5" open><summary class="flex cursor-pointer list-none items-center justify-between gap-5 font-bold"><span>What kind of work does Premier handle?</span><span class="text-[#829b38] text-xl transition group-open:rotate-45">+</span></summary><p class="pt-3 pr-8 text-sm leading-7 text-[#666a61]">Premier Concrete and Tractor Services focuses on concrete work and tractor/dirt work. Contact the team with your project details to confirm whether the job is a fit.</p></details>
+          <details class="group py-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-5 font-bold"><span>Can I ask about a driveway or concrete slab?</span><span class="text-[#829b38] text-xl transition group-open:rotate-45">+</span></summary><p class="pt-3 pr-8 text-sm leading-7 text-[#666a61]">Yes. Call or send an email with the type of concrete project, the property location and any measurements or photos you have.</p></details>
+          <details class="group py-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-5 font-bold"><span>Do you take on tractor and dirt work?</span><span class="text-[#829b38] text-xl transition group-open:rotate-45">+</span></summary><p class="pt-3 pr-8 text-sm leading-7 text-[#666a61]">Tractor and dirt work are part of the services presented by Premier. Get in touch to describe the site and the work you need done.</p></details>
+          <details class="group py-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-5 font-bold"><span>What areas do you serve?</span><span class="text-[#829b38] text-xl transition group-open:rotate-45">+</span></summary><p class="pt-3 pr-8 text-sm leading-7 text-[#666a61]">Premier is based in the Attalla, Alabama area. Call to confirm availability for your specific property location.</p></details>
+          <details class="group py-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-5 font-bold"><span>How do I get an estimate?</span><span class="text-[#829b38] text-xl transition group-open:rotate-45">+</span></summary><p class="pt-3 pr-8 text-sm leading-7 text-[#666a61]">Call or email with your name, phone number, project type, location and a short description. Photos can also help explain what you have in mind.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="bg-[#dfe3d1] py-24 lg:py-32">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-[.85fr_1.15fr] gap-14 lg:gap-24">
+        <div data-aos="fade-up"><p class="text-xs tracking-[.2em] uppercase text-[#71813e] mb-6">04 / Let's get to work</p><h2 class="display text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-[-.065em] leading-[.98]">What's your<br>next <span class="text-[#71813e]">project?</span></h2><p class="mt-8 text-[#666a61] leading-7 max-w-md">Tell us a little about the job. The more we know, the easier it is to start the conversation.</p><div class="mt-10 space-y-5"><a href="tel:+12564868126" class="flex items-center gap-4 font-bold"><span class="w-10 h-10 border border-[#aeb39e] flex items-center justify-center">↗</span>+1 256-486-8126</a><a href="https://wa.me/12564868126" target="_blank" rel="noopener" class="flex items-center gap-4 font-bold"><span class="w-10 h-10 border border-[#aeb39e] flex items-center justify-center">◉</span>Message on WhatsApp</a><a href="mailto:mikespremierconcrete@gmail.com" class="flex items-center gap-4 font-bold break-all"><span class="w-10 h-10 border border-[#aeb39e] flex items-center justify-center">✉</span>mikespremierconcrete@gmail.com</a><a href="https://www.google.com/maps/search/?api=1&query=Highway+11%2C+Attalla%2C+AL+35953" target="_blank" rel="noopener" class="flex items-center gap-4 text-sm text-[#666a61]"><span class="w-10 h-10 border border-[#aeb39e] flex items-center justify-center">⌖</span>Highway 11, Attalla, AL 35953</a></div></div>
+        <div class="bg-white p-7 sm:p-10 lg:p-12 shadow-[0_25px_70px_rgba(23,25,22,.08)]" data-aos="fade-up" data-aos-delay="120"><div class="flex justify-between items-start gap-5 mb-8"><div><p class="text-[10px] uppercase tracking-[.2em] text-[#829b38]">Project inquiry</p><h3 class="display text-2xl sm:text-3xl font-extrabold mt-3">Request an estimate</h3></div><span class="text-3xl text-[#829b38]">↗</span></div>
+          <form id="estimateForm" class="space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5"><label class="block text-xs font-semibold">Your name<input class="field mt-2" name="name" placeholder="Full name" required></label><label class="block text-xs font-semibold">Phone number<input class="field mt-2" name="phone" type="tel" placeholder="(256) 000-0000" required></label></div>
+            <label class="block text-xs font-semibold">Email address<input class="field mt-2" name="email" type="email" placeholder="you@example.com"></label>
+            <label class="block text-xs font-semibold">What kind of work do you need?<select class="field mt-2" name="project" required><option value="" disabled selected>Select a project type</option><option>Concrete driveway / flatwork</option><option>Slab / residential concrete</option><option>Tractor / dirt work</option><option>Other project</option></select></label>
+            <label class="block text-xs font-semibold">Tell us about your project<textarea class="field mt-2 min-h-[120px] resize-y" name="details" placeholder="Project location, approximate size, timeline, and anything else we should know..."></textarea></label>
+            <button class="lime-btn w-full py-4 px-6 flex justify-between items-center text-xs font-bold uppercase tracking-[.15em]" type="submit">Send project inquiry <span class="text-lg">↗</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#171916] text-white pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8"><div class="flex flex-col md:flex-row justify-between gap-10 pb-12 border-b border-white/15"><a href="#top" class="flex items-center gap-3 h-fit"><span class="w-10 h-10 border border-[#c8e16a] flex items-center justify-center text-[#c8e16a] font-extrabold text-lg">P.</span><span class="leading-tight"><span class="block font-bold tracking-[.12em] text-[13px]">PREMIER</span><span class="block text-[9px] tracking-[.19em] text-white/55">CONCRETE & TRACTOR SERVICES</span></span></a><p class="max-w-sm text-sm text-white/55 leading-6">Concrete and tractor services in Attalla, Alabama. Let's talk about your next project.</p><a href="tel:+12564868126" class="lime-btn px-6 py-4 h-fit text-xs uppercase tracking-widest font-bold">Call the team ↗</a></div><div class="pt-7 flex flex-col sm:flex-row justify-between gap-3 text-[10px] text-white/40 tracking-wide"><span>© <span id="year"></span> Premier Concrete and Tractor Services.</span><span>Attalla, Alabama · All rights reserved.</span></div></div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({once:true,offset:70,duration:750,easing:'ease-out-cubic'});
+    document.querySelectorAll('img[data-fallback]').forEach(img=>{img.addEventListener('error',()=>{const fallback=img.dataset.fallback;if(fallback){img.dataset.fallback='';img.src=fallback;}else{img.classList.add('hidden');img.parentElement.classList.add('bg-[#c9cbbf]');}});});
+    const heroCheck=new Image(); heroCheck.onerror=()=>{document.querySelector('.hero-bg').style.backgroundImage="linear-gradient(90deg,rgba(17,20,17,.92),rgba(17,20,17,.72)),url('https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D1920%2Cfit%3Dcrop/m2WEZr9oybunOQnk/davis-concrete-4-pQtTeWN2Wg3mEpSh.webp')";}; heroCheck.src='https://amlconcrete.com.au/assets/hero-concrete-work-Dgw-byN5.jpg';
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+    document.querySelectorAll('#mobileMenu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('hidden')));
+    document.getElementById('estimateForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget);const subject=encodeURIComponent('Project estimate request');const body=encodeURIComponent(`Name: ${f.get('name')}\nPhone: ${f.get('phone')}\nEmail: ${f.get('email')}\nProject: ${f.get('project')}\n\nProject details:\n${f.get('details')}`);window.location.href=`mailto:mikespremierconcrete@gmail.com?subject=${subject}&body=${body}`;});
+  </script>
+</body>
+</html>
